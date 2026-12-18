@@ -1,4 +1,4 @@
-# AIDA (DIGIT)
+# AIDA (DIGIT)　https://aida.ktym-kyou0107.workers.dev/login
 
 **DIGIT IT KITAQ 2026** で開発したPM（プロジェクト管理）ツールです。
 
